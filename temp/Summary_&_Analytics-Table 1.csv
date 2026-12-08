@@ -1,0 +1,21 @@
+Glass & Glass-Ceramic Dielectric Loss Dataset — Summary & Analytics,,,,,,
+,,,,,,
+Dataset Metric,Value,,Compound / Oxide,Occurrences (Count),Avg Content When Present,Max Content
+Total Entries,106,,SiO2,93,59.47,100.00
+Numeric Dielectric Loss Entries,101,,B2O3,89,14.64,100.00
+Range / Inequality DL Entries,5,,Al2O3,57,16.97,100.00
+Min Dielectric Loss,0.000080,,CaO,50,14.24,50.10
+Median Dielectric Loss,0.003000,,MgO,52,10.78,25.00
+Max Dielectric Loss,0.471000,,BaO,5,20.80,30.00
+Mean SiO2 (mol%),52.10,,ZnO,12,18.12,71.00
+,,,ZrO2,7,21.74,50.00
+,,,PbO,9,16.91,25.00
+,,,Bi2O3,6,16.00,40.00
+,,,La2O3,4,0.65,1.20
+,,,CuO,10,0.43,1.25
+,,,TiO2,1,6.45,6.45
+,,,MnO2,1,1.60,1.60
+,,,GeO2,1,1.00,1.00
+,,,SnO2,0,0.00,0.00
+,,,BaZr(BO3)2,1,100.00,100.00
+,,,CaZrO3,0,0.00,0.00
