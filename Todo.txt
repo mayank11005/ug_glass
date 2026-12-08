@@ -15,3 +15,9 @@ git push -u origin main --force
 5) thread plotting- https://github.com/starrydata/starrydata_datasets/blob/master/RockSalt_type/PbTe_TE-Properties.ipynb
 6) thermal conducvity and electical conducvity - https://github.com/starrydata/starrydata_datasets/blob/master/datasets/20190711/20190711_preprocessing_interpolated_data.csv
 7)
+
+
+
+
+dielectric-> compostion
+compositon-> dielectric
