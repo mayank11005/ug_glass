@@ -19,5 +19,11 @@ git push -u origin main --force
 
 
 
+
+
 dielectric-> compostion
 compositon-> dielectric
+remove the rows with compsoiotn occuring ==1
+
+
+
